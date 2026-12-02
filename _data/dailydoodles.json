@@ -2,6 +2,36 @@
 {
     "doodles": [
 		{
+            "path": "assets/img/daily_doodle/20261201_ShinyTreeckoSticker.png",
+            "date": "2026-12-01",
+            "title": "Shiny Treecko Sticker",
+            "comments": ""
+        },
+		{
+            "path": "assets/img/daily_doodle/20261130_ShinyTreeckoShuffleSticker.png",
+            "date": "2026-11-30",
+            "title": "Shiny Treecko Sticker from Shuffle Sticker",
+            "comments": "From Pokemon Shuffle"
+        },
+		{
+            "path": "assets/img/daily_doodle/20261129_BelliboltSticker.png",
+            "date": "2026-11-29",
+            "title": "Bellibolt Sticker",
+            "comments": ""
+        },
+		{
+            "path": "assets/img/daily_doodle/20261128_SnorlaxSticker.png",
+            "date": "2026-11-28",
+            "title": "Snorlax Sticker",
+            "comments": ""
+        },
+		{
+            "path": "assets/img/daily_doodle/20261117_ShinyPawniardSticker.png",
+            "date": "2026-11-17",
+            "title": "Shiny Pawniard Sticker",
+            "comments": ""
+        },
+		{
             "path": "assets/img/daily_doodle/20261109_ShinyGigantamaxDuraludonShuffleSticker.png",
             "date": "2026-11-09",
             "title": "Shiny Gigantamax Duraludon Sticker",
